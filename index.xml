@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <information>
+    <name>Max Light</name>
+    <version>2.0.0</version>
+    <description>밝은 에디토리얼 무료 티스토리 스킨. 다크모드, 자동 목차, 읽기 진행바, 코드 복사를 제공합니다.</description>
+    <license>Free for personal and commercial blog use. Please keep the small footer credit.</license>
+  </information>
+  <author>
+    <name>Max Kim</name>
+    <homepage>https://maxworld7070.tistory.com</homepage>
+    <email></email>
+  </author>
+  <default>
+    <recentEntries>5</recentEntries>
+    <recentComments>5</recentComments>
+    <recentTrackbacks>5</recentTrackbacks>
+    <tagsInCloud>30</tagsInCloud>
+    <tagCloudColor>0</tagCloudColor>
+    <expandComment>0</expandComment>
+    <expandTrackback>0</expandTrackback>
+    <lengthOfRecentEntries>60</lengthOfRecentEntries>
+    <lengthOfRecentComments>60</lengthOfRecentComments>
+    <lengthOfRecentTrackbacks>60</lengthOfRecentTrackbacks>
+    <lengthOfLink>60</lengthOfLink>
+    <showListOnCategory>1</showListOnCategory>
+    <showListLock>0</showListLock>
+    <entriesOnGuestbook>10</entriesOnGuestbook>
+    <entriesOnPage>10</entriesOnPage>
+    <sortCategories>0</sortCategories>
+    <useSlogan>1</useSlogan>
+    <tree>
+      <color>000000</color>
+      <bgColor>FFFFFF</bgColor>
+      <activeColor>2563EB</activeColor>
+      <activeBgColor>FFFFFF</activeBgColor>
+      <labelLength>60</labelLength>
+      <showValue>1</showValue>
+    </tree>
+    <contentWidth>760</contentWidth>
+  </default>
+</skin>
